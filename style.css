@@ -1,0 +1,58 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#fff;
+}
+
+.container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:90%;
+    margin:auto;
+    padding-top:20px;
+}
+
+.left{
+    width:45%;
+}
+
+.left img{
+    width:100%;
+    height:auto;
+}
+
+.right{
+    width:50%;
+}
+
+h1{
+    text-align:center;
+}
+
+hr{
+    border:2px solid red;
+    margin-bottom:20px;
+}
+
+label{
+    display:inline-block;
+    width:150px;
+    font-weight:bold;
+}
+
+input[type=text],
+input[type=date],
+input[type=time]{
+    width:180px;
+    padding:5px;
+}
+
+textarea{
+    width:380px;
+}
+
+button{
+    padding:8px 20px;
+    font-size:16px;
+}
